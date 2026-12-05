@@ -1,0 +1,29 @@
+{
+  "Name": "Neonatal EEG Graded for Severity of Background Abnormalities",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "John M. O'Toole",
+    "Sean R. Mathieson",
+    "Fabio Magarelli",
+    "William P. Marnane",
+    "Gordon Lightbody",
+    "Geraldine B. Boylan"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.7477575",
+      "URL": "https://zenodo.org/records/7477575"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-023-02002-8",
+    "https://zenodo.org/records/7477575"
+  ],
+  "EthicsApprovals": [
+    "The study to collect EEG data at Cork University Maternity Hospital was approved by the Cork Ethics Research Committee. The same ethics committee also approved the Open Access release of the fully and irrevocably anonymised EEG recordings. (doi:10.1038/s41597-023-02002-8 (Scientific Data data descriptor, Methods))"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

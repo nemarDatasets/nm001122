@@ -1,0 +1,29 @@
+{
+  "onset": {
+    "Description": "Start of the graded 1-hour epoch (seconds from recording start)"
+  },
+  "duration": {
+    "Description": "Epoch duration in seconds (EDF header)"
+  },
+  "trial_type": {
+    "Description": "Consensus background-abnormality grade of the epoch"
+  },
+  "grade": {
+    "Description": "Upstream consensus grade",
+    "Levels": {
+      "1": "normal or mildly abnormal",
+      "2": "moderately abnormal",
+      "3": "severely abnormal",
+      "4": "inactive"
+    }
+  },
+  "eeg_quality_comment": {
+    "Description": "Upstream EEG_quality_comment (free text)"
+  },
+  "seizures_present": {
+    "Description": "Upstream seizures_YN (Y/N)"
+  },
+  "seizures_comment": {
+    "Description": "Upstream seizures_comment (free text)"
+  }
+}

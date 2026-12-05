@@ -1,0 +1,2 @@
+onset	duration	trial_type	grade	eeg_quality_comment	seizures_present	seizures_comment
+0	3600.0	background grade 3	3	Repetitive electrical artefact over O2 electrode throughout epoch plus ECG artefact over O1.	N	n/a
