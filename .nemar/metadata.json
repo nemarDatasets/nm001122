@@ -1,0 +1,108 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "John M. O'Toole": {
+      "orcid": "0000-0001-9021-1183",
+      "affiliations": [
+        {
+          "name": "University College Cork"
+        }
+      ]
+    },
+    "Sean R. Mathieson": {},
+    "Fabio Magarelli": {
+      "orcid": "0000-0002-5199-395X"
+    },
+    "William P. Marnane": {
+      "orcid": "0000-0002-5039-1498",
+      "affiliations": [
+        {
+          "name": "University College Cork"
+        }
+      ]
+    },
+    "Gordon Lightbody": {
+      "orcid": "0000-0002-8155-0826",
+      "affiliations": [
+        {
+          "name": "University College Cork"
+        }
+      ]
+    },
+    "Geraldine B. Boylan": {
+      "orcid": "0000-0003-0920-5291",
+      "affiliations": [
+        {
+          "name": "University College Cork"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.7477575",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02002-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001122",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001122",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Neonatal EEG Graded for Severity of Background Abnormalities",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.29 GB (170 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Multichannel neonatal EEG recorded from 53 full-term newborns with hypoxic-ischaemic encephalopathy in the neonatal intensive care unit of Cork University Maternity Hospital, Ireland. The dataset comprises 169 one-hour EEG epochs, each graded for severity of background abnormalities (grades 1-4) by two experts with a consensus grade. This is a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "Nine-electrode EEG (F3, F4, C3, C4, O1, O2, T3, T4, Cz) was recorded at 200 or 256 Hz depending on the recorder. One-hour EDF epochs are included unmodified, without filtering or resampling, and the consensus background-abnormality grade, EEG quality comment and seizure flag are stored in events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "neonatal EEG"
+    },
+    {
+      "term": "Hypoxia-Ischemia, Brain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020925"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "background abnormality grading"
+    },
+    {
+      "term": "neonatal intensive care"
+    }
+  ],
+  "source_hash": "da3f250fe7eab38c6ea6fe64876e587985b3b2268d5078d292764af589cbee8c"
+}
